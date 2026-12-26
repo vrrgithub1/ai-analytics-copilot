@@ -32,11 +32,11 @@ The project uses LangGraph to coordinate specialized agents: a SQL Analyst gener
 5. **Business Partner** creates the executive memo from the verified SQL output.
 6. LangGraph returns the complete state for JSON, CLI, and Streamlit outputs.
 
-All data aggregation is performed by DuckDB. The agents structure and interpret verified results but do not replace the SQL execution step.
-
 ## Multi-Agent Architecture
 
 ![Multi-Agent Architecture](./Multi-Agent-Architecture.png)
+
+All data aggregation is performed by DuckDB. The agents structure and interpret verified results but do not replace the SQL execution step.
 
 ## Project Structure
 
@@ -44,6 +44,8 @@ All data aggregation is performed by DuckDB. The agents structure and interpret 
 ai-analytics-copilot/
 ├── app.py
 ├── environment.yml
+├── .env
+├── .gitignore
 ├── src/
 │   ├── agents.py
 │   ├── db_setup.py
@@ -68,7 +70,7 @@ ai-analytics-copilot/
 Clone the repository and enter the project directory:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/vrrgithub1/ai-analytics-copilot.git
 cd ai-analytics-copilot
 ```
 
